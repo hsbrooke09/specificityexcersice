@@ -1,0 +1,77 @@
+
+html { font-size: 16px; }
+body { font-family: system-ui, Arial, sans-serif; color: #222; line-height: 1.6; }
+wrap {
+  color: #333;
+  font-size: 18px;
+}
+h1 {
+    color: orange;
+}
+.headline {
+  color: green;
+}
+#main {
+  color: blue;
+}
+h1.title {
+  color: purple;
+}
+:root h1#main.title.headline {
+    color: orange;
+}
+.wrap h1 {
+    color: brown;
+}
+.text.note {
+    color: teal;
+}
+.note.text {
+    color: crimson;
+}
+.panel .text.note {color: #0a4a7a;}
+#card .cta a {
+  color: #0055cc;
+}
+footer .text {
+  color: #4a4a4a;
+}
+#card .text:first-of-type {
+  background-color: lightgray;
+}
+.text-block {
+  color: red !important;
+  font-size: 20px !important;
+}
+h3 + p {
+  font-weight: bold;
+  color: #333;
+}
+
+
+h3 ~ p {
+  font-style: italic; 
+}
+
+
+.featured-card h3::first-letter {
+  font-size: 2.5em;
+  font-family: serif;
+  color: #c00;
+  float: left;
+  line-height: 1;
+  padding-right: 5px;
+}
+
+
+.wrap a:visited {
+  color: #800080; 
+}
+p {
+    color: lightgreen;
+}
+article p {
+    color: lightgreen;
+}
+/* This is a multi-line comment.
+   It can span across several lines. */
